@@ -7,27 +7,40 @@ To develop a static Restaurant website to display the food items and services pr
 ## DESIGN STEPS:
 
 ### Step 1:
-Requirement collection.
+Requirement collection. The restaurant chosen is Kaveri Kitchen, a South Indian restaurant in Chennai. The site has four menus: Home, Menu, Administration and Contact Us.
 
 ### Step 2:
-Creating the layout using HTML and CSS.
+Creating the layout using HTML and CSS. All pages share one header, one navigation bar and one footer. CSS Grid is used for the card layouts so they adapt to mobile screens.
 
 ### Step 3:
-Updating the sample content.
+Updating the sample content. The Menu page lists 12 food items, the Administration page lists 6 people with photos and designations, and the Contact Us page lists the address, phone and e-mail.
 
 ### Step 4:
-Choose the appropriate style and color scheme.
+Choose the appropriate style and color scheme. Colors are taken from a South Indian meal on a banana leaf:
+
+| Role | Name | Hex |
+|---|---|---|
+| Header, footer, headings | Banana-leaf green | #1F4D3A |
+| Banner and call-to-action background | Deep leaf green | #14392B |
+| Buttons, card top border, active link | Turmeric gold | #E3A72F |
+| Prices | Chilli red | #B3341F |
+| Page background | Jasmine white | #F7F9F4 |
+| Alternate sections | Mint | #E7EFE4 |
+
+Green gives a fresh, natural feel suited to food. Gold draws attention to buttons and the active menu. Red is used only for prices so they stand out.
 
 ### Step 5:
-Validate the layout in various browsers.
+Validate the layout in various browsers (Chrome, Firefox, Edge) and on a mobile-size window.
 
 ### Step 6:
-Validate the HTML code.
+Validate the HTML code using the W3C Markup Validator (https://validator.w3.org).
 
 ### Step 7:
-Publish the website in the given URL.
+Publish the website in the given URL using GitHub Pages.
 
 ## PROGRAM:
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -238,9 +251,10 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid #d6e0d3}
 
 </body>
 </html>
-## OUTPUT:
-<img width="1907" height="950" alt="image" src="https://github.com/user-attachments/assets/d682a190-5936-45f0-a23a-e9eb063782ef" />
+```
 
+## OUTPUT:
+<img width="1907" height="950" alt="Screenshot 2026-12-05 074324" src="https://github.com/user-attachments/assets/313eb2aa-8c75-45ad-bdb0-1c813fefc459" />
 
 ## RESULT:
-The program for designing software company website using HTML and CSS is completed successfully.
+The program for designing a restaurant website using HTML and CSS is completed successfully.
